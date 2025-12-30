@@ -1,0 +1,18 @@
+Smart-Water-Distribution-System-IoT/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── src/
+│   ├── sensors/
+│   │   └── water_level_sensor.py
+│   ├── actuators/
+│   │   └── valve_control.py
+│   ├── wifi_connect.py
+│   └── main.py
+├── web_app/
+│   ├── app.py
+│   └── templates/
+│       └── dashboard.html
+├── README.md
+├── requirements.txt
+└── LICENSE
